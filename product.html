@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marshmallow Dream Font | Cute Font Store</title>
+    <meta name="description" content="Get Marshmallow Dream - a soft, delicious font perfect for your creative projects. Buy now starting at $15.00.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Lexend:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Custom Style for Product Page -->
+    <style>
+        .product-page { padding: 4rem 0; background-color: #fafafa; }
+        .product-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; margin-top: 2rem; }
+        
+        /* Main Preview Area */
+        .main-preview { border-radius: 40px; background-color: var(--secondary); padding: 4rem; box-shadow: var(--shadow-sm); position: relative; }
+        .hero-font-text { font-size: 8rem; color: var(--primary); font-family: 'DSMendel', sans-serif; text-align: center; margin: 4rem 0; line-height: 1; }
+        .font-type-info { color: var(--text-muted); font-size: 0.9rem; position: absolute; top: 30px; left: 30px; }
+        
+        /* Sidebar Cart */
+        .product-sidebar { background: white; border-radius: 30px; padding: 2.5rem; box-shadow: var(--shadow-sm); border: 1px solid #f0f0f0; height: fit-content; }
+        .badge-new { background: #4CAF50; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.7rem; font-weight: 800; margin-bottom: 1rem; display: inline-block; }
+        .product-sidebar h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .product-sidebar .price { font-size: 2rem; margin-bottom: 2rem; }
+        
+        .license-options { margin-bottom: 2.5rem; }
+        .license-options h4 { margin-bottom: 1rem; color: var(--text-muted); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+        .license-card { border: 1px solid #eee; border-radius: 15px; padding: 1.5rem; margin-bottom: 1rem; cursor: pointer; transition: var(--transition); display: flex; justify-content: space-between; align-items: center; }
+        .license-card.active { border-color: var(--primary); background: var(--secondary); border-width: 2px; }
+        .license-card:hover { border-color: var(--primary-light); }
+        .license-card div { display: flex; flex-direction: column; }
+        .license-name { font-weight: 700; color: var(--dark); font-size: 1.1rem; }
+        .license-desc { font-size: 0.8rem; color: var(--text-muted); }
+        .license-price { font-weight: 800; color: var(--primary); font-size: 1.2rem; }
+
+        .btn-buy { width: 100%; display: block; text-align: center; padding: 20px; font-size: 1.2rem; margin-bottom: 1.5rem; }
+        .sidebar-footer { font-size: 0.8rem; text-align: center; color: var(--text-muted); }
+
+        /* Styles List (Regular, Bold, Italic) */
+        .font-styles-list { margin-top: 4rem; }
+        .font-styles-list h3 { margin-bottom: 2rem; }
+        .style-item { background: white; border-radius: 20px; padding: 2rem; margin-bottom: 1.5rem; border: 1px solid #f0f0f0; display: flex; justify-content: space-between; align-items: center; }
+        .style-preview { font-size: 2rem; color: var(--dark); flex: 1; }
+        .style-label { opacity: 0.5; font-size: 0.9rem; font-weight: 700; text-transform: uppercase; width: 150px; text-align: right; }
+
+        @media (max-width: 1024px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .hero-font-text { font-size: 5rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar (Same as index) -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <span class="icon">💖</span>
+                <span class="text">DSIIN Studio</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#fonts" class="active">My Product</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="#" class="nav-btn">Cute Letter</a></li>
+            </ul>
+            <div class="nav-extra">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn">🛒 <span class="badge">0</span></button>
+            </div>
+            <button class="mobile-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Product Section -->
+    <main class="product-page">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="index.html#fonts">Fonts</a> / <span>Marshmallow Dream</span>
+            </div>
+
+            <div class="product-grid">
+                <!-- Left: Big Preview & Details -->
+                <div class="product-detail">
+                    <div class="main-preview">
+                        <span class="font-type-info">Type: Display Sans / Character Set: Basic Latin</span>
+                        <div class="hero-font-text" id="product-preview-target">Marshmallow</div>
+                        <p style="text-align: center; font-style: italic; opacity: 0.6;">A dreamy, soft, and delicious font for your sweetest designs.</p>
+                    </div>
+
+                    <div class="font-styles-list">
+                        <h3>Included Styles</h3>
+                        <div class="style-item">
+                            <div class="style-preview" style="font-weight: 400; font-family: 'DSMendel', sans-serif;">Marshmallow Regular</div>
+                            <div class="style-label">Regular</div>
+                        </div>
+                        <div class="style-item">
+                            <div class="style-preview" style="font-weight: 800; font-family: 'DSMendel', sans-serif;">Marshmallow Bold</div>
+                            <div class="style-label">Bold</div>
+                        </div>
+                        <div class="style-item">
+                            <div class="style-preview" style="font-weight: 400; font-style: italic; font-family: 'DSMendel', sans-serif;">Marshmallow Italic</div>
+                            <div class="style-label">Italic</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Purchase Sidebar -->
+                <aside class="product-sidebar">
+                    <span class="badge-new">NEW RELEASE</span>
+                    <h1>Marshmallow Dream</h1>
+                    <p class="price">$15.00</p>
+                    
+                    <div class="license-options">
+                        <h4>Selection License</h4>
+                        <div class="license-card active">
+                            <div>
+                                <span class="license-name">Personal Pack</span>
+                                <span class="license-desc">For private & non-profit use</span>
+                            </div>
+                            <span class="license-price">$15.00</span>
+                        </div>
+                        <div class="license-card">
+                            <div>
+                                <span class="license-name">Commercial Pack</span>
+                                <span class="license-desc">For business & client work</span>
+                            </div>
+                            <span class="license-price">$45.00</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-buy">Buy Now</button>
+                    <p class="sidebar-footer">Instant access after checkout. Includes OTF, TTF & WOFF2 formats.</p>
+                </aside>
+            </div>
+
+            <!-- More Fonts -->
+            <section class="featured-fonts" style="padding-bottom: 0; margin-top: 4rem;">
+                <div class="section-header">
+                    <h2>More Sweet Fonts</h2>
+                </div>
+                <div class="font-grid">
+                    <div class="font-card" data-font="Cloudy Monis">
+                        <div class="font-preview" style="background-color: #ffeef2;">
+                            <span class="preview-text" style="font-family: 'DSMendel', sans-serif;">Cloudy Monis</span>
+                        </div>
+                        <div class="font-info">
+                            <h3>Cloudy Monis</h3>
+                            <p class="price">$12.00</p>
+                            <a href="#" class="btn btn-sm btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+                    <div class="font-card" data-font="Sweet Berry">
+                        <div class="font-preview" style="background-color: #f0f4ff;">
+                            <span class="preview-text" style="font-family: 'DSMendel', sans-serif;">Sweet Berry</span>
+                        </div>
+                        <div class="font-info">
+                            <h3>Sweet Berry</h3>
+                            <p class="price">$15.00</p>
+                            <a href="#" class="btn btn-sm btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer same as index -->
+    <footer class="main-footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 DSIIN Studio Store. Made with 💖 for DSIIN Studio.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Simple license selection logic
+        document.querySelectorAll('.license-card').forEach(card => {
+            card.addEventListener('click', () => {
+                document.querySelectorAll('.license-card').forEach(c => c.classList.remove('active'));
+                card.classList.add('active');
+                const price = card.querySelector('.license-price').textContent;
+                document.querySelector('.product-sidebar .price').textContent = price;
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Font Store | Premium Fonts for DSIIN Studio</title>
+    <meta name="description" content="Discover cute, premium fonts for your creative projects. Try live previews and buy your favorite fonts today.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Lexend:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon placeholder -->
+    <link rel="icon" href="https://img.icons8.com/color/48/heart-with-arrow.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <span class="icon">💖</span>
+                <span class="text">DSIIN Studio</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#fonts">My Product</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="nav-btn">Cute Letter</a></li>
+            </ul>
+            <div class="nav-extra">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn">🛒 <span class="badge">0</span></button>
+            </div>
+            <button class="mobile-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge-vibrant">GLOBAL DESIGN EXCELLENCE</span>
+                <h1>wellcome to <br><span class="highlight">DSIIN Studio</span></h1>
+                <p>เปลี่ยนงานธรรมดาให้ “น่ารักขึ้นทันที” ด้วยฟอนต์ลายมือของเรา 💕 <br>ใช้ง่าย โหลดไว พร้อมใช้งานทั้งเชิงส่วนตัวและเชิงพาณิชย์</p>
+                <div class="hero-actions">
+                    <a href="#fonts" class="btn btn-primary">🔍 My Product</a>
+                    <a href="#about" class="btn btn-secondary">See Details</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-card">
+                    <img src="profile/IMG_0113.png" alt="DSIIN Studio Profile" class="main-img">
+                    <div class="floating-badge top-right">✨ New</div>
+                    <div class="floating-badge bottom-left">💖 Love</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Filters -->
+    <section class="quick-filters">
+        <div class="container filter-scroll">
+            <button class="filter-chip active"><span class="icon">📂</span> สินค้าทั้งหมด</button>
+            <button class="filter-chip"><span class="icon">✍️</span> ฟอนต์ลายมือ</button>
+            <button class="filter-chip"><span class="icon">🧸</span> ฟอนต์อิโมจิ</button>
+            <button class="filter-chip"><span class="icon">🔥</span> ฟอนต์ขายดี</button>
+            <button class="filter-chip"><span class="icon">🏷️</span> ฟอนต์โปรโมชั่น</button>
+        </div>
+    </section>
+
+    <!-- Featured Fonts -->
+    <section id="fonts" class="featured-fonts">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Product</h2>
+                <a href="#" class="view-all">View All Fonts →</a>
+            </div>
+            <div id="font-grid" class="font-grid">
+                <!-- Dynamically loaded via main.js -->
+            </div>
+            
+            <div class="load-more-container">
+                <button id="load-more-btn" class="btn btn-primary btn-load-more">ดูสินค้าอื่นๆเพิ่มเติม</button>
+                <p id="font-stats" class="font-stats">แสดง 24 จาก 193 ฟอนต์</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Preview Tool -->
+    <section class="live-preview-section">
+        <div class="container">
+            <div class="preview-tool-card">
+                <div class="tool-header">
+                    <span class="tool-icon">✨</span>
+                    <h3>Live Font Preview</h3>
+                    <p>ทดลองพิมพ์ฟอนต์ก่อนสั่งซื้อ</p>
+                </div>
+                <div class="tool-body">
+                    <textarea id="preview-input" placeholder="ลองพิมพ์ภาษาไทยด้วยฟอนต์ DSMendel ตรงนี้ได้เลย... ✨" style="font-family: 'DSMendel', sans-serif;"></textarea>
+                    <div class="tool-controls">
+                        <select id="font-selector">
+                            <option value="'DSAlmond'">DSAlmond</option>
+                            <option value="'DSAn-ko'">DS An-ko</option>
+                            <option value="'DSAroimak'">DSAroimak</option>
+                            <option value="'DSBagel'">DSBagel</option>
+                            <option value="'DSBali'">DSBali</option>
+                            <option value="'DSBallet'">DSBallet</option>
+                            <option value="'DSBanball'">DSBanball</option>
+                            <option value="'DSBangsaen'">DSBangsaen</option>
+                            <option value="'DSBansuan'">DSBansuan</option>
+                            <option value="'DSBirthday'">DSBirthday</option>
+                            <option value="'DSBualoy'">DS Bualoy</option>
+                            <option value="'DSCalcium'">DSCalcium</option>
+                            <option value="'DSCalculus'">DSCalculus</option>
+                            <option value="'DSCaramel'">DSCaramel</option>
+                            <option value="'DSCarrot'">DS Carrot</option>
+                            <option value="'DSChaingmai'">DSChaingmai</option>
+                            <option value="'DSChanomnueb'">DS Chanomnueb</option>
+                            <option value="'DSCheescake'">DSCheescake</option>
+                            <option value="'DSCoachella'">DSCoachella</option>
+                            <option value="'DSDaosao'">DSDaosao</option>
+                            <option value="'DSEclairs'">DSEclairs</option>
+                            <option value="'DSFender'">DSFender</option>
+                            <option value="'DSGanesh'">DSGanesh</option>
+                            <option value="'DSGoodday'">DSGoodday</option>
+                            <option value="'DSHawkins'">DS Hawkins</option>
+                            <option value="'DSHomok'">DSHomok</option>
+                            <option value="'DSHongyok'">DS Hongyok</option>
+                            <option value="'DSInter'">DSInter</option>
+                            <option value="'DSJaonaay'">DSJaonaay</option>
+                            <option value="'DSKaphrao'">DSKaphrao</option>
+                            <option value="'DSKhaiwan'">DSKhaiwan</option>
+                            <option value="'DSKhamuu'">DSKhamuu</option>
+                            <option value="'DSKhanomtan'">DSKhanomtan</option>
+                            <option value="'DSKhonglen'">DSKhonglen</option>
+                            <option value="'DSKluai-thot'">DSKluai-thot</option>
+                            <option value="'DSlandokmai'">ฟอนต์ลานดอกไม้</option>
+                            <option value="'DSLepan'">DSLepan</option>
+                            <option value="'DSLookpeach'">DSLookpeach</option>
+                            <option value="'DSMala'">DS Mala (Spicy)</option>
+                            <option value="'DSMalfeilTester'">DSMalfeilTester</option>
+                            <option value="'DSMaltese'">DSMaltese</option>
+                            <option value="'DSManow'">DSManow</option>
+                            <option value="'DSManwan'">DSManwan</option>
+                            <option value="'DSMarvel'">DSMarvel</option>
+                            <option value="'DSMascot'">DSMascot</option>
+                            <option value="'DSMatoer'">DSMatoer</option>
+                            <option value="'DSMelbourne'">DSMelbourne</option>
+                            <option value="'DSMelon'">DSMelon</option>
+                            <option value="'DSMendel'" selected>DS Mendel (New Default)</option>
+                            <option value="'DSMerlin'">DSMerlin</option>
+                            <option value="'DSMeter'">DSMeter</option>
+                            <option value="'DSMokaeng'">DSMokaeng</option>
+                            <option value="'DSMonThong'">DSMonThong</option>
+                            <option value="'DSMookrobThin'">DSMookrobThin</option>
+                            <option value="'DSMorgan'">DSMorgan</option>
+                            <option value="'DSMotor'">DS Motor</option>
+                            <option value="'DSMueangjeen'">DSMueangjeen</option>
+                            <option value="'DSMustang'">DS Mustang</option>
+                            <option value="'DSMustard'">DSMustard</option>
+                            <option value="'DSNangsue'">DSNangsue</option>
+                            <option value="'DSNewclear'">DS Newclear</option>
+                            <option value="'DSNewyear'">DSNewyear</option>
+                            <option value="'DSNoodle'">DSNoodle</option>
+                            <option value="'DSOilpastel'">DSOilpastel</option>
+                            <option value="'DSPasta'">DSPasta</option>
+                            <option value="'DSPhloenWan'">DSPhloenWan</option>
+                            <option value="'DSPhukhao'">DSPhukhao</option>
+                            <option value="'DSReindeer'">DSReindeer</option>
+                            <option value="'DSScalar'">DSScalar</option>
+                            <option value="'DSSomwhan'">DSSomwhan</option>
+                            <option value="'DSSpacebar'">DSSpacebar</option>
+                            <option value="'DSStar'">DSStar</option>
+                            <option value="'DSSubway'">DS Subway</option>
+                            <option value="'DSSunday'">DSSunday</option>
+                            <option value="'DSSydney'">DSSydney</option>
+                            <option value="'DSThunder'">DSThunder</option>
+                            <option value="'DSValentine'">DS Valentine</option>
+                            <option value="'DSWednesday'">DSWednesday</option>
+                            <option value="'DSWelcome'">DSWelcome</option>
+                            <option value="'DSbah-chang'">DSbah-chang</option>
+                            <option value="'DSbhayu'">DSbhayu</option>
+                            <option value="'DScatier'">DScatier</option>
+                            <option value="'DScharlotte'">DScharlotte</option>
+                            <option value="'DSchocomilk'">DSchocomilk</option>
+                            <option value="'DScyclone'">DScyclone</option>
+                            <option value="'DScynthia'">DScynthia</option>
+                            <option value="'DSdiana'">DSdiana</option>
+                            <option value="'DSfigure'">DSfigure</option>
+                            <option value="'DSfongnom'">DSfongnom</option>
+                            <option value="'DSgalileo'">DSgalileo</option>
+                            <option value="'DShippie'">DShippie</option>
+                            <option value="'DSkhaoklong'">DSkhaoklong</option>
+                            <option value="'DSluxury'">DSluxury</option>
+                            <option value="'DSmajor'">DSmajor</option>
+                            <option value="'DSmannoeiTester'">DSmannoeiTester</option>
+                            <option value="'DSmaple'">DSmaple</option>
+                            <option value="'DSmargie'">DSmargie</option>
+                            <option value="'DSmaterial'">DSmaterial</option>
+                            <option value="'DSminako'">DSminako</option>
+                            <option value="'DSmolecules'">DSmolecules</option>
+                            <option value="'DSmooyong'">DSmooyong</option>
+                            <option value="'DSmooyor'">DSmooyor</option>
+                            <option value="'DSnommi'">DSnommi</option>
+                            <option value="'DSpadlom'">DSpadlom</option>
+                            <option value="'DSpakkrob'">DSpakkrob</option>
+                            <option value="'DSpanfilm'">DSpanfilm</option>
+                            <option value="'DSpangyen'">DSpangyen</option>
+                            <option value="'DSpuimek'">DSpuimek</option>
+                            <option value="'DSsaifah'">DSsaifah</option>
+                            <option value="'DSstevia'">DSstevia</option>
+                            <option value="'DSsummer'">DSsummer</option>
+                            <option value="'DStakeab'">DStakeab</option>
+                            <option value="'DSthianhom'">DSthianhom</option>
+                            <option value="'DSwaidek'">DSwaidek</option>
+                            <option value="'RGHongkong'">RGHongkong</option>
+                            <option value="'RGVictoria'">RGVictoria</option>
+                            <option value="'TKAnis'">TKAnis</option>
+                            <option value="'TKAnlene'">TKAnlene</option>
+                            <option value="'TKBluewhale'">TKBluewhale</option>
+                            <option value="'TKBobtail'">TKBobtail</option>
+                            <option value="'TKCanele'">TKCanele</option>
+                            <option value="'TKCayla'">TKCayla</option>
+                            <option value="'TKCindy'">TKCindy</option>
+                            <option value="'TKConnor'">TKConnor</option>
+                            <option value="'TKCreampuff'">TKCreampuff</option>
+                            <option value="'TKCulture'">TKCulture</option>
+                            <option value="'TKDragon'">TKDragon</option>
+                            <option value="'TKFilson'">TKFilson</option>
+                            <option value="'TKHarmony'">TKHarmony</option>
+                            <option value="'TKKaiFahPayaLor'">TKKaiFahPayaLor</option>
+                            <option value="'TKKamin'">TKKamin</option>
+                            <option value="'TKKhaopad'">TKKhaopad</option>
+                            <option value="'TKKhaosoi'">TKKhaosoi</option>
+                            <option value="'TKLasta'">TKLasta</option>
+                            <option value="'TKManmuang'">TKManmuang</option>
+                            <option value="'TKMaphrao'">TKMaphrao</option>
+                            <option value="'TKMartin'">TKMartin</option>
+                            <option value="'TKMooDeng'">TKMooDeng</option>
+                            <option value="'TKMoobin'">TKMoobin</option>
+                            <option value="'TKMoojeaw'">TKMoojeaw</option>
+                            <option value="'TKMooji'">TKMooji</option>
+                            <option value="'TKNeptune'">TKNeptune</option>
+                            <option value="'TKNilda'">TKNilda</option>
+                            <option value="'TKNokkaeo'">TKNokkaeo</option>
+                            <option value="'TKPahMai'">TKPahMai</option>
+                            <option value="'TKPangpond'">TKPangpond</option>
+                            <option value="'TKPatty'">TKPatty</option>
+                            <option value="'TKPeter'">TKPeter</option>
+                            <option value="'TKPetnoi'">TKPetnoi</option>
+                            <option value="'TKPudding'">TKPudding</option>
+                            <option value="'TKSangkhaya'">TKSangkhaya</option>
+                            <option value="'TKSinclair'">TKSinclair</option>
+                            <option value="'TKSomtum'">TKSomtum</option>
+                            <option value="'TKSudjai'">TKSudjai</option>
+                            <option value="'TKTeddy'">TKTeddy</option>
+                            <option value="'TKThanos'">TKThanos</option>
+                            <option value="'TKTuna'">TKTuna</option>
+                            <option value="'TKVenus'">TKVenus</option>
+                            <option value="'TKYukHin'">TKYukHin</option>
+                        </select>
+                        <input type="range" id="size-slider" min="20" max="100" value="48">
+                        <span id="size-label">48px</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container grid-2">
+            <div class="about-content">
+                <h2>We Believe Typography Should Spark Joy!</h2>
+                <p>Every font in our collection is handpicked to provide the best creative experience. We focus on legibility, aesthetics, and that "cute" factor that makes your designs stand out.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <strong>50+</strong>
+                        <span>Premium Fonts</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>10k+</strong>
+                        <span>Happy Creators</span>
+                    </div>
+                </div>
+                <div class="author-quote">
+                    <img src="https://i.pravatar.cc/150?u=cute" alt="Founder" class="avatar">
+                    <div>
+                        <p class="quote">"Designing with cute fonts is like adding a sprinkle of magic to your work."</p>
+                        <cite>— Thanakorn Roffy, Founder</cite>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="soft-card">
+                    <!-- Placeholder or SVG -->
+                    <div class="svg-placeholder">💖</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-center">
+                <h2>Customer Reviews</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testi-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"แวะมารีวิวด้วยเลยค้าบ เราชอบฟอนต์ของร้านนี้มากเลย ใช้ได้น่ารักสุดๆทุกๆงานเราใช้ฟอนต์ของร้านนี้มาตลอดเลย ขอบคุณนะครับที่ทำฟอนต์สวยๆมาให้ใช้"</p>
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/100?u=1" alt="User">
+                        <span>Sarah J.</span>
+                    </div>
+                </div>
+                <div class="testi-card highlight-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"เราซื้อมา 3 ฟอนต์ แต่งรูปเยอะขึ้น แฟนชม พี่ชม ว่างานน่ารักมากๆ"</p>
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/100?u=2" alt="User">
+                        <span>Mark T.</span>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"ฟอนต์น่ารักมากๆ ขอเวลาเก็บตังก่อนนะคะเดี๋ยวกลับมา"</p>
+                    <div class="user">
+                        <img src="https://i.pravatar.cc/100?u=3" alt="User">
+                        <span>3aibai_⋆୨୧˚</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq" style="padding: 8rem 0; background-color: #fff;">
+        <div class="container">
+            <div class="section-center" style="margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem;">❓ คำถามที่พบบ่อย (FAQ)</h2>
+                <p style="color: var(--text-muted); margin-top: 10px;">ทุกข้อสงสัยเกี่ยวกับการใช้งานฟอนต์ เรามีคำตอบให้ที่นี่ครับ ✨</p>
+            </div>
+            <div class="faq-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="faq-card" style="padding: 2.5rem; border: 1px solid #f0f0f0; border-radius: 30px; background: #fcfcfc;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 1rem;">⚡</span>
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">ชำระเงินแล้วโหลดได้เมื่อไหร่?</h3>
+                    <p style="color: var(--text-muted);">ระบบอัตโนมัติจะส่ง Link ให้ดาวน์โหลดทันทีหลังชำระเงินสำเร็จครับ รวดเร็วไม่ต้องรอนาน</p>
+                </div>
+                <div class="faq-card" style="padding: 2.5rem; border: 1px solid #f0f0f0; border-radius: 30px; background: #fcfcfc;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 1rem;">💼</span>
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">ฟอนต์ใช้เชิงพาณิชย์ได้ไหม?</h3>
+                    <p style="color: var(--text-muted);">ได้ทุกฟอนต์ครับ ซื้อครั้งเดียวใช้ได้ยาวๆ ทั้งงานส่วนตัวและงานขาย (แต่งรูป, ทำสื่อ, ทำคลิป)</p>
+                </div>
+                <div class="faq-card" style="padding: 2.5rem; border: 1px solid #f0f0f0; border-radius: 30px; background: #fcfcfc;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 1rem;">🆘</span>
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">มีปัญหาการติดตั้งหรือไฟล์เสีย?</h3>
+                    <p style="color: var(--text-muted);">ไม่ต้องกังวลครับ ทักแอดมินทาง LINE หรือ Facebook เพื่อรับไฟล์ใหม่หรือรับคำปรึกษาได้ทันทีครับ</p>
+                </div>
+            </div>
+            <div class="section-center" style="margin-top: 4rem;">
+                <a href="#contact" class="btn btn-primary" style="padding: 1.2rem 3rem;">📮 สอบถามเพิ่มเติม คลิกที่นี่</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-card">
+                <h2>Thank you to all our customers for your support <br>and for supporting our work 💖</h2>
+                <p>เราจะตั้งใจพัฒนาผลงานที่ดีที่สุดเพื่อคุณต่อไป</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container section-center">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">ช่องทางการติดตาม</h2>
+            <p style="color: var(--text-muted); margin-bottom: 3rem;">สอบถามข้อมูลเพิ่มเติม หรือปรึกษาเรื่องฟอนต์ได้ที่ช่องทางด้านล่างนี้เลย ! 📮</p>
+            <div class="contact-grid">
+                <a href="#" class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <strong>LINE</strong>
+                    <span>@dsiin_studio</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <span class="contact-icon">📘</span>
+                    <strong>Facebook</strong>
+                    <span>DSIIN Studio</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <span class="contact-icon">📸</span>
+                    <strong>Instagram</strong>
+                    <span>@dsiin.studio</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <span class="contact-icon">🎵</span>
+                    <strong>TikTok</strong>
+                    <span>@dsiin_studio</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="icon">💖</span>
+                    <span class="text">DSIIN Studio</span>
+                </div>
+                <p>Curated premium fonts for designers who love a touch of sweetness.</p>
+                <div class="social-links">
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">License Info</a></li>
+                    <li><a href="#">Font Request</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Order Tracking</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DSIIN Studio Store. Made with 💖 for DSIIN Studio.</p>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close">&times;</button>
+            <div class="modal-content">
+                <div class="modal-image-area">
+                    <div id="modal-font-preview" class="font-preview"></div>
+                </div>
+                <div class="modal-info-area">
+                    <span class="badge-vibrant">PRODUCT DETAIL</span>
+                    <h2 id="modal-title">Font Name</h2>
+                    <p class="modal-price" id="modal-price">$0.00</p>
+                    <div class="modal-description">
+                        <p>ลูกค้าสามารถใช้งานในเชิงพาณิชย์ได้ ประกอบงานขายที่ก่อให้เกิดรายได้ <br><br>Xห้ามนำไฟล์ไปแจก แถม ขายต่อ ห้ามลงกลุ่ม หรือส่งต่อให้บุคคลอื่นX <br><br>พบเจอทำผิดกฎทางร้านปรับ 20,000 บาท</p>
+                        <ul class="modal-features">
+                            <li>✨ High-quality glyphs</li>
+                            <li>📦 Includes OTF, TTF, WOFF</li>
+                            <li>💖 Personal & Commercial use</li>
+                        </ul>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="product.html" id="modal-buy-btn" class="btn btn-primary btn-large">Confirm & Buy Now</a>
+                        <p style="font-size: 0.8rem; margin-top: 1rem; color: var(--text-muted);">* Instant digital download after purchase</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
